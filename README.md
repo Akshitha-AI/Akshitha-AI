@@ -1,16 +1,23 @@
-## Hi there 👋
+<h1 align="center">Akshitha Reddy</h1>
+<p align="center"><i>AI enthusiast. Always learning. Building every day.</i></p>
 
-<!--
-**Akshitha-AI/Akshitha-AI** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINK">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+</p>
 
-Here are some ideas to get you started:
+## About Me
+- B.Tech 3rd year in Artificial Intelligence at IFHE
+- Passionate about AI and Machine Learning
+- Currently learning: Python, ML, Deep Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech Stack
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+## GitHub Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Akshitha-AI&show_icons=true&theme=tokyonight"/>
+</p>
