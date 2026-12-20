@@ -4,6 +4,9 @@
 <p align="center">
  <a href="https://www.linkedin.com/in/akshitha-reddy2006">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <a href="https://leetcode.com/u/Akshitha_Reddy19/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
   </a>
 </p>
 
