@@ -2,7 +2,7 @@
 <p align="center"><i>AI enthusiast. Always learning. Building every day.</i></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINK">
+ <a href="https://www.linkedin.com/in/akshitha-reddy2006">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
